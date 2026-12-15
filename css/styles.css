@@ -33,13 +33,13 @@ a {
 }
 
 .site-header {
-    height: 88px;
+    min-height: 120px;
     padding: 0 6vw;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid var(--line);
-    background: #fff;
+    border-bottom: 1px solid #3a3a3a;
+    background: #000;
     position: relative;
     z-index: 5
 }
@@ -47,16 +47,19 @@ a {
 .brand {
     display: flex;
     align-items: center;
-    gap: 12px;
-    font-size: 13px;
+    gap: 0;
+    font-size: 0;
     font-weight: 800;
-    letter-spacing: .12em
+    letter-spacing: .12em;
+    color: #fff;
+    flex-shrink: 0
 }
 
 .brand img {
-    width: 230px;
-    height: 80px;
+    width: 300px;
+    height: 100px;
     object-fit: contain;
+    display: block
 }
 
 .nav {
@@ -67,6 +70,10 @@ a {
     font-weight: 700;
     letter-spacing: .08em;
     text-transform: uppercase
+}
+
+.nav a {
+    color: #fff
 }
 
 .nav a {
@@ -81,8 +88,8 @@ a {
 
 .nav .nav-cart {
     padding: 11px 16px;
-    background: var(--charcoal);
-    color: white;
+    background: var(--blue);
+    color: #000;
     border: 0
 }
 
@@ -90,7 +97,8 @@ a {
     display: none;
     background: none;
     border: 0;
-    font-size: 25px
+    font-size: 25px;
+    color: #fff
 }
 
 .hero {
@@ -645,36 +653,40 @@ a {
 
 @media(max-width:760px) {
     .site-header {
-        height: 72px;
-        padding: 0 5vw
+        min-height: 90px;
+        padding: 0 5vw;
+        background: #000
     }
 
     .brand {
-        font-size: 10px
+        font-size: 0;
+        gap: 0
     }
 
     .brand img {
-        width: 43px;
-        height: 43px
+        width: 190px;
+        height: 70px;
+        object-fit: contain
     }
 
     .menu-toggle {
         display: block;
-        color: var(--charcoal)
+        color: #fff
     }
 
     .nav {
         display: none;
         position: absolute;
-        top: 72px;
+        top: 90px;
         left: 0;
         right: 0;
-        background: #fff;
+        background: #000;
+        color: #fff;
         padding: 18px 6vw 25px;
         flex-direction: column;
         align-items: stretch;
         gap: 5px;
-        border-bottom: 1px solid var(--line)
+        border-bottom: 1px solid #3a3a3a
     }
 
     .nav.open {
@@ -682,7 +694,8 @@ a {
     }
 
     .nav a {
-        padding: 12px 0
+        padding: 12px 0;
+        color: #fff
     }
 
     .nav .nav-cart {
