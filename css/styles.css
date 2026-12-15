@@ -744,8 +744,11 @@ a {
     }
 
     .simple-page {
-        padding: 70px 0
-    }
+    background: #e8dcc2;
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+}
 
     .site-footer div {
         flex-wrap: wrap;
