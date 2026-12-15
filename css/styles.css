@@ -1,7 +1,7 @@
 :root {
     --charcoal: #292b27;
     --blue: #78909a;
-    --green: #526b5b;
+    --green: #92785d;
     --red: #a66f45;
     --paper: #e8dcc2;
     --ink: #292b27;
@@ -301,7 +301,7 @@ a {
 }
 
 .boat-image {
-    background: linear-gradient(160deg, #e1e0d3, #aab8ad 48%, #526b5b 49%, #293b38)
+    background: linear-gradient(160deg, #eee6d5, #b8c2c1 48%, #78909a 49%, #3d5056)
 }
 
 .boat-image:before {
@@ -481,7 +481,7 @@ a {
 }
 
 .art-dinghy {
-    background: linear-gradient(160deg, #e1e0d3, #aab8ad 48%, #526b5b 49%, #293b38)
+    background: linear-gradient(160deg, #eee6d5, #b8c2c1 48%, #78909a 49%, #3d5056)
 }
 
 .art-dinghy:before {
@@ -780,4 +780,109 @@ a {
 .arrow,
 .text-link b {
     color: var(--green);
+}
+
+
+/* Page-wide heritage palette */
+body {
+    background: #f5f0e5;
+}
+
+.intro {
+    background: #f5f0e5;
+}
+
+.category-grid {
+    background: #f5f0e5;
+}
+
+.catalog-page {
+    background: #e8dcc2;
+}
+
+.page-heading {
+    color: var(--ink);
+}
+
+.product-grid {
+    background: #e8dcc2;
+}
+
+.product-card {
+    background: #f5f0e5;
+}
+
+.product-detail {
+    background: #f5f0e5;
+}
+
+.detail-grid {
+    background: #f5f0e5;
+}
+
+.detail-art {
+    background: #3d5056;
+    color: #b8c8ca;
+    border-color: #c9bda8;
+}
+
+.format-panel {
+    background: #e8dcc2;
+    border: 1px solid #d7ccb8;
+}
+
+.simple-page {
+    background: #e8dcc2;
+}
+
+.simple-page .lead {
+    color: #5d5a52;
+}
+
+.process-band {
+    background: #e8dcc2;
+}
+
+.category-card,
+.product-card {
+    border-color: #d7ccb8;
+    background: #fbf8f0;
+}
+
+.category-image,
+.product-art {
+    background-color: #3d5056;
+}
+
+.boat-image,
+.art-dinghy {
+    background: linear-gradient(160deg, #eee6d5, #b8c2c1 48%, #78909a 49%, #3d5056);
+}
+
+.tag,
+.process-steps b,
+.arrow,
+.text-link b {
+    color: var(--blue);
+}
+
+.text-link {
+    border-color: var(--blue);
+}
+
+.notice {
+    background: #f5f0e5;
+    border-left-color: var(--red);
+}
+
+@media (max-width: 760px) {
+    .catalog-page,
+    .simple-page,
+    .product-detail {
+        background: #e8dcc2;
+    }
+
+    .product-card {
+        background: #fbf8f0;
+    }
 }
