@@ -889,3 +889,13 @@ body {
         background: #fbf8f0;
     }
 }
+
+.simple-page {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    box-sizing: border-box;
+    padding-left: max(6vw, calc((100% - 1100px) / 2));
+    padding-right: max(6vw, calc((100% - 1100px) / 2));
+}
