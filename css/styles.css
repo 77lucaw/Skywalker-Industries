@@ -54,9 +54,9 @@ a {
 }
 
 .brand img {
-    width: 55px;
-    height: 55px;
-    object-fit: contain
+    width: 230px;
+    height: 80px;
+    object-fit: contain;
 }
 
 .nav {
